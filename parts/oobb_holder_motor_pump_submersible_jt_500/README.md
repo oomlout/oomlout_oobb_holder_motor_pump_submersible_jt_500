@@ -1,6 +1,10 @@
 # JT-500 holder - M3 x 16 mm
 
 <!-- workshop:start -->
+[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+
+**Before you print** — Check the 15.5 mm roof openings against the outlet and cable connector. Keep the inlet slots clear.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

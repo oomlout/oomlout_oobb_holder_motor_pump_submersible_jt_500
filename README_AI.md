@@ -47,13 +47,17 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_holder_motor_pump_submersible_jt_500` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Confirm the pump orientation and that the support ledges land between inlet slots. Check the 3 mm space below the fins.
+**Check the result** — Confirm the pump orientation and that the support ledges land between inlet slots. Check the 3 mm space below the fins. Check the 15.5 mm roof openings against the outlet and cable connector. Keep the inlet slots clear.
 
 [Layout SCAD](parts/oobb_holder_motor_pump_submersible_jt_500/3dpr.scad) · [Layout STL](parts/oobb_holder_motor_pump_submersible_jt_500/3dpr.stl) · [Printer project](parts/oobb_holder_motor_pump_submersible_jt_500/working.3mf) · [Plate assignments](parts/oobb_holder_motor_pump_submersible_jt_500/plates.yaml) · [Assembly PDF](parts/oobb_holder_motor_pump_submersible_jt_500/assembly/assembly_instructions.pdf) · [First of 3 indexed pieces](parts/oobb_holder_motor_pump_submersible_jt_500/part_1/)
 
 ## Rebuild the documentation
 
-Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.
+
+Edit [working_ai.yaml](working_ai.yaml) for descriptions, links and individual design notes. The [templates](showcase/templates/) control the layout. Install the documentation dependencies with `python -m pip install -r showcase/requirements.txt`.
+
+Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
 <!-- workshop:end -->
 
 Start with [the build and verification guide](CATALOGUE_BUILD.md). Edit the geometry and illustrated sequence in [config/part_details/oobb_holder_motor_pump_submersible_jt_500](config/part_details/oobb_holder_motor_pump_submersible_jt_500). Keep the original pump mesh and drawing as reference inputs. Use the project_base stages and the shared OOBB presentation colours. The standalone files under part_1, part_2 and part_3 identify the base, clamp and cover respectively.

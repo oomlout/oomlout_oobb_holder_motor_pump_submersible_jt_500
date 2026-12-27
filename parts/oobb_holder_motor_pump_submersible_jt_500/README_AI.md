@@ -47,7 +47,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_holder_motor_pump_submersible_jt_500` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Confirm the pump orientation and that the support ledges land between inlet slots. Check the 3 mm space below the fins.
+**Check the result** — Confirm the pump orientation and that the support ledges land between inlet slots. Check the 3 mm space below the fins. Check the 15.5 mm roof openings against the outlet and cable connector. Keep the inlet slots clear.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 3 indexed pieces](part_1/)
 <!-- workshop:end -->
