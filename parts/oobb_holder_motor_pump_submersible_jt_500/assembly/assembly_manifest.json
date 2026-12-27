@@ -1,5 +1,5 @@
 {
-  "ai_message": "This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.",
+  "ai_message": "Check the port positions and the cable connector against your pump before printing.",
   "book": {
     "cover_subtitle": "5 x 5 OOBB base / M3 x 16 mm screws",
     "cover_title": "JT-500 pump holder",
@@ -11,18 +11,22 @@
       "Fasteners: four M3 x 16 mm countersunk screws driven upward; four side-loaded M3 nuts.",
       "Top cover: two M3 x 16 mm countersunk screws; six M6 attachment nuts plus two M3 fixing nuts.",
       "Top openings: 15.5 mm for the outlet and cable; route the free cable end before lowering the clamp.",
-      "One print file: base face down, clamp on its open side, cover flat with countersinks upward.",
+      "Print one set or replace individual pieces. Put the base feet up, the clamp on its open side and the cover countersinks up.",
       "Either pump orientation fits. Two 4 mm wide tongues support the rear housing between the inlet openings.",
-      "Regenerate CAD, renders and instructions: python action_make_holder.py",
+      "Rebuild with python action_make_all.py",
       "See Assembly in the part README for the numbered steps and fit checks.",
-      "AI-generated CAD images and instructions. Errors possible. Physical fit and slicing unverified."
+      "Check the fit with your pump. Physical fit and strength remain unverified."
     ],
     "details_title": "Project details",
+    "front_caption": "Check the outlet and cable above the cover.",
     "hardware_title": "Hardware",
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_holder_motor_pump_submersible_jt_500/tree/main/parts/oobb_holder_motor_pump_submersible_jt_500",
     "logo_svg": "source_file/oomlout_logo_unshaded_original.svg",
     "logo_symbol_subpaths": 3,
+    "parts_title": "Parts",
     "project_name": "oomlout_oobb_holder_motor_pump_submersible_jt_500",
     "project_url": "https://github.com/oomlout/oomlout_oobb_holder_motor_pump_submersible_jt_500",
+    "rear_caption": "Check the inlet openings below the base.",
     "signature_pages": 4,
     "summary_description": "Completed edge-aligned JT-500 holder with its captive-nut cover.",
     "summary_step": true,
@@ -30,14 +34,14 @@
     "summary_view": "book_cover",
     "viewer_enabled": true,
     "viewer_layout": "a4-landscape-four-step",
-    "viewer_start": "page-03",
+    "viewer_start": "page-01",
     "viewer_url": ""
   },
   "configuration_title": "M3 x 16 mm / JT-500",
   "creator_name": "Oomlout",
   "creator_url": "https://github.com/oomlout",
-  "credit": "Documentation follows Oomlout's wave-drive assembly book and OOBB presentation conventions; the pump fit follows the supplied JT-500 dimension drawing.",
-  "credit_url": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_wave_drive_version_5",
+  "credit": "The holder follows the OOBB presentation and assembly conventions and the supplied JT-500 dimension drawing.",
+  "credit_url": "https://github.com/oomlout/oomlout_oobb_version_5",
   "description": "Mount a JT-500 submersible pump upright on a 5 \u00d7 5 OOBB base with the outlet facing either way. Two ledges support the pump between its rear inlet openings, leaving a water path underneath. The base, clamp and top cover print together as three separate pieces.",
   "installation": [
     "Check that the pump rear face rests on both retaining tongues and that the fins pass into the water openings.",
@@ -54,12 +58,67 @@
   },
   "parts": {
     "base": {
-      "id": "oobb_holder_motor_pump_submersible_jt_500__base",
-      "name": "Retaining base",
-      "printed": true,
-      "quantity": 1,
       "key": "base",
-      "identity_source": "Project printed part"
+      "id": "oobb_holder_motor_pump_submersible_jt_500/part_1",
+      "name": "Retaining base",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "1t3pfh_1",
+      "short_url": "https://oom.lt/a/1t3pfh_1",
+      "short_label": "oom.lt/a/1t3pfh_1",
+      "links": {
+        "a": "https://oom.lt/a/1t3pfh_1",
+        "bip": "https://oom.lt/bip/comic_siege_will_involve_1",
+        "md5": "https://oom.lt/md5/2e5903_1",
+        "oomp": "https://oom.lt/oomp/oobb_holder_motor_pump_submersible_jt_500_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_motor_pump_submersible_jt_500/tree/main/parts/oobb_holder_motor_pump_submersible_jt_500/part_1",
+      "printed": true,
+      "catalogue_url": "https://github.com/oomlout/oomlout_oobb_holder_motor_pump_submersible_jt_500/tree/main/parts/oobb_holder_motor_pump_submersible_jt_500/part_1",
+      "step": 1,
+      "redirect_status": "Pending external redirect index"
+    },
+    "top": {
+      "key": "top",
+      "id": "oobb_holder_motor_pump_submersible_jt_500/part_2",
+      "name": "Two-wall clamp",
+      "quantity": 1,
+      "index": 2,
+      "md5_6_alpha": "1t3pfh_2",
+      "short_url": "https://oom.lt/a/1t3pfh_2",
+      "short_label": "oom.lt/a/1t3pfh_2",
+      "links": {
+        "a": "https://oom.lt/a/1t3pfh_2",
+        "bip": "https://oom.lt/bip/comic_siege_will_involve_2",
+        "md5": "https://oom.lt/md5/2e5903_2",
+        "oomp": "https://oom.lt/oomp/oobb_holder_motor_pump_submersible_jt_500_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_motor_pump_submersible_jt_500/tree/main/parts/oobb_holder_motor_pump_submersible_jt_500/part_2",
+      "printed": true,
+      "catalogue_url": "https://github.com/oomlout/oomlout_oobb_holder_motor_pump_submersible_jt_500/tree/main/parts/oobb_holder_motor_pump_submersible_jt_500/part_2",
+      "step": 3,
+      "redirect_status": "Pending external redirect index"
+    },
+    "lid": {
+      "key": "lid",
+      "id": "oobb_holder_motor_pump_submersible_jt_500/part_3",
+      "name": "Captive nut cover",
+      "quantity": 1,
+      "index": 3,
+      "md5_6_alpha": "1t3pfh_3",
+      "short_url": "https://oom.lt/a/1t3pfh_3",
+      "short_label": "oom.lt/a/1t3pfh_3",
+      "links": {
+        "a": "https://oom.lt/a/1t3pfh_3",
+        "bip": "https://oom.lt/bip/comic_siege_will_involve_3",
+        "md5": "https://oom.lt/md5/2e5903_3",
+        "oomp": "https://oom.lt/oomp/oobb_holder_motor_pump_submersible_jt_500_3"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_motor_pump_submersible_jt_500/tree/main/parts/oobb_holder_motor_pump_submersible_jt_500/part_3",
+      "printed": true,
+      "catalogue_url": "https://github.com/oomlout/oomlout_oobb_holder_motor_pump_submersible_jt_500/tree/main/parts/oobb_holder_motor_pump_submersible_jt_500/part_3",
+      "step": 6,
+      "redirect_status": "Pending external redirect index"
     },
     "capscrew": {
       "catalogue_url": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
@@ -69,65 +128,65 @@
       "printed": false,
       "quantity": 2,
       "key": "capscrew",
-      "identity_source": "OOMP catalogue identity; public working.yaml checked 2026-11-17",
+      "step": 6,
       "md5": "8dc04ae0424362764ab344c4d6c2d0ef",
-      "md5_6_alpha": "5j422",
-      "short_url": "https://oom.lt/a/5j422",
-      "short_label": "oom.lt/a/5j422",
-      "redirect_status": "Not verified; code generation does not register a redirect"
-    },
-    "lid": {
-      "id": "oobb_holder_motor_pump_submersible_jt_500__lid",
-      "name": "Captive nut cover",
-      "printed": true,
-      "quantity": 1,
-      "key": "lid",
-      "identity_source": "Project printed part"
+      "md5_6_alpha": "5j422v",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
+      "bip_39_4_word_underscore": "miss_across_retreat_loyal",
+      "short_url": "https://oom.lt/a/5j422v",
+      "short_label": "oom.lt/a/5j422v",
+      "redirect_status": "Use direct catalogue URL"
     },
     "m3nut": {
-      "catalogue_url": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3",
+      "catalogue_url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
       "detail": "Cover-fixing nuts in the lower roof side slots.",
       "id": "hardware_nut_m3",
       "name": "M3 hex nut",
       "printed": false,
       "quantity": 2,
       "key": "m3nut",
-      "identity_source": "OOMP catalogue identity; public working.yaml checked 2026-11-17",
+      "step": 5,
       "md5": "632d2f1cf592d38bafebf6dcced02499",
-      "md5_6_alpha": "3vb5b",
-      "short_url": "https://oom.lt/a/3vb5b",
-      "short_label": "oom.lt/a/3vb5b",
-      "redirect_status": "Not verified; code generation does not register a redirect"
+      "md5_6_alpha": "3vb5bz",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+      "bip_39_4_word_underscore": "glimpse_harvest_shrimp_twenty",
+      "short_url": "https://oom.lt/a/3vb5bz",
+      "short_label": "oom.lt/a/3vb5bz",
+      "redirect_status": "Use direct catalogue URL"
     },
     "m6nut": {
-      "catalogue_url": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m6",
+      "catalogue_url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6",
       "detail": "Six accessible top attachment nuts on the 15 mm grid.",
       "id": "hardware_nut_m6",
       "name": "M6 hex nut",
       "printed": false,
       "quantity": 6,
       "key": "m6nut",
-      "identity_source": "OOMP catalogue identity; public working.yaml checked 2026-11-17",
+      "step": 5,
       "md5": "0c5aa07f0758332d210758db9c5a2270",
-      "md5_6_alpha": "hcps",
-      "short_url": "https://oom.lt/a/hcps",
-      "short_label": "oom.lt/a/hcps",
-      "redirect_status": "Not verified; code generation does not register a redirect"
+      "md5_6_alpha": "hcpsye",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6",
+      "bip_39_4_word_underscore": "arrange_steak_cabin_attitude",
+      "short_url": "https://oom.lt/a/hcpsye",
+      "short_label": "oom.lt/a/hcpsye",
+      "redirect_status": "Use direct catalogue URL"
     },
     "nut": {
-      "catalogue_url": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3",
+      "catalogue_url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
       "detail": "Ordinary hex nut, not a nylon-insert locknut.",
       "id": "hardware_nut_m3",
       "name": "M3 hex nut",
       "printed": false,
       "quantity": 4,
       "key": "nut",
-      "identity_source": "OOMP catalogue identity; public working.yaml checked 2026-11-17",
+      "step": 3,
       "md5": "632d2f1cf592d38bafebf6dcced02499",
-      "md5_6_alpha": "3vb5b",
-      "short_url": "https://oom.lt/a/3vb5b",
-      "short_label": "oom.lt/a/3vb5b",
-      "redirect_status": "Not verified; code generation does not register a redirect"
+      "md5_6_alpha": "3vb5bz",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+      "bip_39_4_word_underscore": "glimpse_harvest_shrimp_twenty",
+      "short_url": "https://oom.lt/a/3vb5bz",
+      "short_label": "oom.lt/a/3vb5bz",
+      "redirect_status": "Use direct catalogue URL"
     },
     "pump": {
       "catalogue_url": "https://github.com/oomlout/oomp_motor_version_5/tree/main/parts/motor_pump_submersible_jt_500",
@@ -137,12 +196,14 @@
       "printed": false,
       "quantity": 1,
       "key": "pump",
-      "identity_source": "OOMP catalogue identity; public working.yaml checked 2026-11-17",
+      "step": 2,
       "md5": "6b36e9f48097980426fd5b6cb41ceefd",
-      "md5_6_alpha": "46lm1",
-      "short_url": "https://oom.lt/a/46lm1",
-      "short_label": "oom.lt/a/46lm1",
-      "redirect_status": "Not verified; code generation does not register a redirect"
+      "md5_6_alpha": "46lm1h",
+      "identity_source": "https://github.com/oomlout/oomp_motor_version_5/tree/main/parts/motor_pump_submersible_jt_500",
+      "bip_39_4_word_underscore": "hen_resemble_large_abuse",
+      "short_url": "https://oom.lt/a/46lm1h",
+      "short_label": "oom.lt/a/46lm1h",
+      "redirect_status": "Use direct catalogue URL"
     },
     "screw": {
       "catalogue_url": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
@@ -152,23 +213,17 @@
       "printed": false,
       "quantity": 4,
       "key": "screw",
-      "identity_source": "OOMP catalogue identity; public working.yaml checked 2026-11-17",
+      "step": 4,
       "md5": "8dc04ae0424362764ab344c4d6c2d0ef",
-      "md5_6_alpha": "5j422",
-      "short_url": "https://oom.lt/a/5j422",
-      "short_label": "oom.lt/a/5j422",
-      "redirect_status": "Not verified; code generation does not register a redirect"
-    },
-    "top": {
-      "id": "oobb_holder_motor_pump_submersible_jt_500__top",
-      "name": "Two-wall clamp",
-      "printed": true,
-      "quantity": 1,
-      "key": "top",
-      "identity_source": "Project printed part"
+      "md5_6_alpha": "5j422v",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
+      "bip_39_4_word_underscore": "miss_across_retreat_loyal",
+      "short_url": "https://oom.lt/a/5j422v",
+      "short_label": "oom.lt/a/5j422v",
+      "redirect_status": "Use direct catalogue URL"
     }
   },
-  "physical_status": "Physical pump fit, printed strength and slicing have not been verified.",
+  "physical_status": "Physical fit and printed strength remain unverified.",
   "preparation": [
     "Print the single 3dpr.stl once: it contains the base, clamp and top cover, separated by 10 mm on the bed. Keep all three pieces separate. The assembly.scad file shows their fitted positions.",
     "Keep the supplied STL orientations: base plate face on the bed with feet upward; clamp on its open side with the pump axis horizontal. Inspect the slicer preview before printing.",
@@ -504,49 +559,93 @@
   "version_description": "The 6 mm base accepts the pump in either orientation. The cover captures six M6 attachment nuts.",
   "printed_keys": [
     "base",
-    "lid",
-    "top"
+    "top",
+    "lid"
   ],
   "physical_item_count": 22,
   "source_hashes": {
-    "working_oomp_populate.py": "8db0563003814f0440b70cacc05ff37c7d3a1480654a86fa68abf8edc6e18446",
-    "working_scad.py": "b4f10a5fa463f72a6bb40971a866705446d6ffa1a1406c43fc60f28fb955df6e",
-    "working_documentation.py": "6d721d2f5e5e600af22e18356f8d70dbadf6118c265fcc6aad32b33c4e72a26c",
-    "components/instructions/render.py": "525e65308a242ab1059f7e13a0390adf6f474086b5c2108b154f7018c7824817",
-    "components/presentation/blender_scene.py": "1e48ce35b78094aea56f1006ec4f6b05a6fd4edcc992646cfebc9b425126c5d5",
+    "config/part_details/oobb_holder_motor_pump_submersible_jt_500/working.yaml": "9a95640e2badf70d31371f8bd375f14ea134907f0397104d6666f4ba6e67b54e",
+    "config/part_details/oobb_holder_motor_pump_submersible_jt_500/assembly.yaml": "47b03ce5d2de25de28032a092a80b822c31d66ed77421f7f32669f6a84d96d15",
+    "working_scad.py": "25c97cc74dae0401c3a2508fa613d38aa8b2af4af6db9782f393f5dc81f7bb67",
+    "components/instructions/render.py": "a733511a97c8c7bca9ffd573493cffbdfa40fddd083046cabf96ebcc9c390669",
+    "components/presentation/blender_scene.py": "1f3da758095285f40da977bac62d2eafb9f249b51e58dba76fed19d1264f9af8",
     "source_file/oomlout_logo_unshaded_original.svg": "72918ba326599a1e6ae495ae4cabb51cc7a462035d35ee30de984229e30d9d67",
     "parts/oobb_holder_motor_pump_submersible_jt_500/3dpr.stl": "911cef104122cff9ce1a2a2519671477aca0ea67eda925940e55fa1f2db93233",
     "parts/oobb_holder_motor_pump_submersible_jt_500/render/mesh_cache/base.stl": "829c03c0316befe6ea85130650b2b98fb5f60b9db4ff4934a91d401cc918aa59",
     "parts/oobb_holder_motor_pump_submersible_jt_500/render/mesh_cache/top.stl": "ea58a7bb1de54b3380e8612c039ac4b6eb7af99cbad3933f0722ad9e690b9f28",
     "parts/oobb_holder_motor_pump_submersible_jt_500/render/mesh_cache/lid.stl": "34caf57d0aad51b7586c1a2d126ac35c3155d3e543e63b112dd7bf80df8f006d",
-    "source_file/pump_reference.stl": "4c93650bd4c8f0e9f691f2c895e2c6fe59c4664f8a3fa50769a72f15f043a404"
+    "source_file/pump_reference.stl": "4c93650bd4c8f0e9f691f2c895e2c6fe59c4664f8a3fa50769a72f15f043a404",
+    "parts/oobb_holder_motor_pump_submersible_jt_500/assembly/render/screw.scad": "bbac5242b3f55a7e1c7983b3fba342506fefffa21287fc8afcadc94e9bec1f5c",
+    "parts/oobb_holder_motor_pump_submersible_jt_500/assembly/render/capscrew.scad": "bbac5242b3f55a7e1c7983b3fba342506fefffa21287fc8afcadc94e9bec1f5c",
+    "parts/oobb_holder_motor_pump_submersible_jt_500/assembly/render/nut.scad": "fec6da7e5a0ab5940ba78fc600c84389c89b186c1778089b559d1a6ce2c7b7b2",
+    "parts/oobb_holder_motor_pump_submersible_jt_500/assembly/render/m3nut.scad": "fec6da7e5a0ab5940ba78fc600c84389c89b186c1778089b559d1a6ce2c7b7b2",
+    "parts/oobb_holder_motor_pump_submersible_jt_500/assembly/render/m6nut.scad": "a5d20c2897f2b01ee7493ab6c7647714ad14674d1106676682b3f585e699baac"
   },
   "hardware_geometry": "Nominal display solids, threads omitted: screw head diameter 6 mm, head depth 1.7 mm, 2 mm hex recess; M3 nut 5.5 mm AF x 2.5 mm; M6 nut 5 mm thick. Not printable replacements.",
   "summary_inventory": {
     "printed": [
       {
-        "id": "oobb_holder_motor_pump_submersible_jt_500__base",
-        "name": "Retaining base",
-        "printed": true,
-        "quantity": 1,
         "key": "base",
-        "identity_source": "Project printed part"
+        "id": "oobb_holder_motor_pump_submersible_jt_500/part_1",
+        "name": "Retaining base",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "1t3pfh_1",
+        "short_url": "https://oom.lt/a/1t3pfh_1",
+        "short_label": "oom.lt/a/1t3pfh_1",
+        "links": {
+          "a": "https://oom.lt/a/1t3pfh_1",
+          "bip": "https://oom.lt/bip/comic_siege_will_involve_1",
+          "md5": "https://oom.lt/md5/2e5903_1",
+          "oomp": "https://oom.lt/oomp/oobb_holder_motor_pump_submersible_jt_500_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_motor_pump_submersible_jt_500/tree/main/parts/oobb_holder_motor_pump_submersible_jt_500/part_1",
+        "printed": true,
+        "catalogue_url": "https://github.com/oomlout/oomlout_oobb_holder_motor_pump_submersible_jt_500/tree/main/parts/oobb_holder_motor_pump_submersible_jt_500/part_1",
+        "step": 1,
+        "redirect_status": "Pending external redirect index"
       },
       {
-        "id": "oobb_holder_motor_pump_submersible_jt_500__lid",
-        "name": "Captive nut cover",
-        "printed": true,
-        "quantity": 1,
-        "key": "lid",
-        "identity_source": "Project printed part"
-      },
-      {
-        "id": "oobb_holder_motor_pump_submersible_jt_500__top",
-        "name": "Two-wall clamp",
-        "printed": true,
-        "quantity": 1,
         "key": "top",
-        "identity_source": "Project printed part"
+        "id": "oobb_holder_motor_pump_submersible_jt_500/part_2",
+        "name": "Two-wall clamp",
+        "quantity": 1,
+        "index": 2,
+        "md5_6_alpha": "1t3pfh_2",
+        "short_url": "https://oom.lt/a/1t3pfh_2",
+        "short_label": "oom.lt/a/1t3pfh_2",
+        "links": {
+          "a": "https://oom.lt/a/1t3pfh_2",
+          "bip": "https://oom.lt/bip/comic_siege_will_involve_2",
+          "md5": "https://oom.lt/md5/2e5903_2",
+          "oomp": "https://oom.lt/oomp/oobb_holder_motor_pump_submersible_jt_500_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_motor_pump_submersible_jt_500/tree/main/parts/oobb_holder_motor_pump_submersible_jt_500/part_2",
+        "printed": true,
+        "catalogue_url": "https://github.com/oomlout/oomlout_oobb_holder_motor_pump_submersible_jt_500/tree/main/parts/oobb_holder_motor_pump_submersible_jt_500/part_2",
+        "step": 3,
+        "redirect_status": "Pending external redirect index"
+      },
+      {
+        "key": "lid",
+        "id": "oobb_holder_motor_pump_submersible_jt_500/part_3",
+        "name": "Captive nut cover",
+        "quantity": 1,
+        "index": 3,
+        "md5_6_alpha": "1t3pfh_3",
+        "short_url": "https://oom.lt/a/1t3pfh_3",
+        "short_label": "oom.lt/a/1t3pfh_3",
+        "links": {
+          "a": "https://oom.lt/a/1t3pfh_3",
+          "bip": "https://oom.lt/bip/comic_siege_will_involve_3",
+          "md5": "https://oom.lt/md5/2e5903_3",
+          "oomp": "https://oom.lt/oomp/oobb_holder_motor_pump_submersible_jt_500_3"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_motor_pump_submersible_jt_500/tree/main/parts/oobb_holder_motor_pump_submersible_jt_500/part_3",
+        "printed": true,
+        "catalogue_url": "https://github.com/oomlout/oomlout_oobb_holder_motor_pump_submersible_jt_500/tree/main/parts/oobb_holder_motor_pump_submersible_jt_500/part_3",
+        "step": 6,
+        "redirect_status": "Pending external redirect index"
       }
     ],
     "hardware": [
@@ -558,42 +657,48 @@
         "printed": false,
         "quantity": 6,
         "key": "capscrew",
-        "identity_source": "OOMP catalogue identity; public working.yaml checked 2026-11-17",
+        "step": 6,
         "md5": "8dc04ae0424362764ab344c4d6c2d0ef",
-        "md5_6_alpha": "5j422",
-        "short_url": "https://oom.lt/a/5j422",
-        "short_label": "oom.lt/a/5j422",
-        "redirect_status": "Not verified; code generation does not register a redirect"
+        "md5_6_alpha": "5j422v",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
+        "bip_39_4_word_underscore": "miss_across_retreat_loyal",
+        "short_url": "https://oom.lt/a/5j422v",
+        "short_label": "oom.lt/a/5j422v",
+        "redirect_status": "Use direct catalogue URL"
       },
       {
-        "catalogue_url": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3",
+        "catalogue_url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
         "detail": "Cover-fixing nuts in the lower roof side slots.",
         "id": "hardware_nut_m3",
         "name": "M3 hex nut",
         "printed": false,
         "quantity": 6,
         "key": "m3nut",
-        "identity_source": "OOMP catalogue identity; public working.yaml checked 2026-11-17",
+        "step": 5,
         "md5": "632d2f1cf592d38bafebf6dcced02499",
-        "md5_6_alpha": "3vb5b",
-        "short_url": "https://oom.lt/a/3vb5b",
-        "short_label": "oom.lt/a/3vb5b",
-        "redirect_status": "Not verified; code generation does not register a redirect"
+        "md5_6_alpha": "3vb5bz",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+        "bip_39_4_word_underscore": "glimpse_harvest_shrimp_twenty",
+        "short_url": "https://oom.lt/a/3vb5bz",
+        "short_label": "oom.lt/a/3vb5bz",
+        "redirect_status": "Use direct catalogue URL"
       },
       {
-        "catalogue_url": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m6",
+        "catalogue_url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6",
         "detail": "Six accessible top attachment nuts on the 15 mm grid.",
         "id": "hardware_nut_m6",
         "name": "M6 hex nut",
         "printed": false,
         "quantity": 6,
         "key": "m6nut",
-        "identity_source": "OOMP catalogue identity; public working.yaml checked 2026-11-17",
+        "step": 5,
         "md5": "0c5aa07f0758332d210758db9c5a2270",
-        "md5_6_alpha": "hcps",
-        "short_url": "https://oom.lt/a/hcps",
-        "short_label": "oom.lt/a/hcps",
-        "redirect_status": "Not verified; code generation does not register a redirect"
+        "md5_6_alpha": "hcpsye",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6",
+        "bip_39_4_word_underscore": "arrange_steak_cabin_attitude",
+        "short_url": "https://oom.lt/a/hcpsye",
+        "short_label": "oom.lt/a/hcpsye",
+        "redirect_status": "Use direct catalogue URL"
       },
       {
         "catalogue_url": "https://github.com/oomlout/oomp_motor_version_5/tree/main/parts/motor_pump_submersible_jt_500",
@@ -603,12 +708,14 @@
         "printed": false,
         "quantity": 1,
         "key": "pump",
-        "identity_source": "OOMP catalogue identity; public working.yaml checked 2026-11-17",
+        "step": 2,
         "md5": "6b36e9f48097980426fd5b6cb41ceefd",
-        "md5_6_alpha": "46lm1",
-        "short_url": "https://oom.lt/a/46lm1",
-        "short_label": "oom.lt/a/46lm1",
-        "redirect_status": "Not verified; code generation does not register a redirect"
+        "md5_6_alpha": "46lm1h",
+        "identity_source": "https://github.com/oomlout/oomp_motor_version_5/tree/main/parts/motor_pump_submersible_jt_500",
+        "bip_39_4_word_underscore": "hen_resemble_large_abuse",
+        "short_url": "https://oom.lt/a/46lm1h",
+        "short_label": "oom.lt/a/46lm1h",
+        "redirect_status": "Use direct catalogue URL"
       }
     ]
   },
@@ -618,6 +725,9 @@
     },
     {
       "kind": "details"
+    },
+    {
+      "kind": "parts"
     },
     {
       "kind": "instructions",
@@ -632,10 +742,9 @@
       "number": 7
     },
     {
-      "kind": "spacer"
-    },
-    {
-      "kind": "parts"
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
     },
     {
       "kind": "back"

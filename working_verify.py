@@ -3,6 +3,9 @@ import hashlib
 import json
 from pathlib import Path
 import shutil
+import sys
+import working_pieces
+from working_populate import SOURCE
 import subprocess
 
 
@@ -33,19 +36,24 @@ def main(**kwargs):
         working.run(run_oomp_populate=True, run_oomp=True, run_scad=True,
                     run_action=False, modes=['true', '3dpr'], save_type='none', navigation=False)
     manifest = {'source_sha256': {}, 'parts': []}
-    for source in ['working_scad.py', 'working_oomp_populate.py', 'source_file/pump_reference.stl']:
+    for source in ['working_scad.py', 'working_oomp_populate.py', 'working_populate.py',
+                   'source_file/pump_reference.stl', (SOURCE/'working.yaml').relative_to(root).as_posix(),
+                   (SOURCE/'assembly.yaml').relative_to(root).as_posix()]:
         manifest['source_sha256'][source] = hashlib.sha256((root / source).read_bytes()).hexdigest()
-    for record in discover(root=root):
+    records = discover(root=root)
+    if len(records) != 1:
+        raise ValueError('Expected one JT-500 holder')
+    for record in records:
         folder, d = record['folder'], record['details']
         if d['piece'] == 'all':
-            subprocess.run([openscad, '--backend=Manifold', '--export-format', 'binstl',
-                            '-o', str(folder / '3dpr.stl'), str(folder / '3dpr.scad')], check=True)
+            working_pieces.compile_layout(folder, openscad)
             manifest['parts'].append({
                 'folder': folder.relative_to(root).as_posix(),
                 'piece': d['piece'], 'screw_length_mm': d['screw_length'],
                 'sha256': hashlib.sha256((folder / '3dpr.stl').read_bytes()).hexdigest(),
             })
             make_piece_cache(folder=folder, details=d)
+            working_pieces.build(folder, d, openscad)
             import working_navigation
             working_navigation.publish(folder=folder)
             import working_scad
@@ -59,7 +67,7 @@ def main(**kwargs):
                             '--autocenter', '--viewall', '--projection=o', '--camera=0,0,40,65,0,35,240',
                             '-o', str(folder / 'preview.png'), str(folder / '3dpr.scad')], check=True)
     (root / 'build_manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
-    result = subprocess.run(['python', '-m', 'unittest', 'discover', '-s', 'tests', '-v'],
+    result = subprocess.run([sys.executable, '-B', '-m', 'unittest', 'discover', '-s', 'tests', '-v'],
                             cwd=root, capture_output=True, text=True)
     qa = root / 'presentation/qa'
     qa.mkdir(parents=True, exist_ok=True)

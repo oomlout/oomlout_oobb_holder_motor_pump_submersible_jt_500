@@ -1,9 +1,9 @@
 # Rebuild the JT-500 holder
 
-Run `python action_make_holder.py` from the project root in the OOBB/OOMP Python environment with OpenSCAD and Blender on PATH. The build exports the combined print, runs the geometry tests, renders the assembly from the exported meshes, then produces the illustrated book and offline viewer.
+Run `python action_make_all.py --slice` from the project root in the OOBB/OOMP Python environment with OpenSCAD and Blender on PATH. The build exports the combined print, runs the geometry tests, renders the assembly from the exported meshes, then produces the illustrated book and offline viewer.
 
 - [Print and assemble the holder](../parts/oobb_holder_motor_pump_submersible_jt_500/README.md#assembly)
-- [Edit dimensions, hardware and assembly steps](../working_oomp_populate.py)
+- [Edit dimensions, hardware and assembly steps](../config/part_details/oobb_holder_motor_pump_submersible_jt_500)
 - [Inspect the editable Blender scenes](scenes/jt500_holder.blend)
 - [Review the mesh measurements](../verification.json) and [test results](qa/test_run.txt)
 

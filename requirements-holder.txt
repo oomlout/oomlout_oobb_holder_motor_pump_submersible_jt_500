@@ -1,0 +1,10 @@
+-r components/print_profiles/requirements.txt
+jinja2
+manifold3d
+matplotlib
+rtree
+reportlab
+svglib
+PyMuPDF
+playwright
+Markdown

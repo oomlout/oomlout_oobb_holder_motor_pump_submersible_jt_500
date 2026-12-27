@@ -6,7 +6,7 @@
 
 The retaining base and two-wall clamp capture a JT-500 pump between its rear housing and front face. Four screws enter from the underside and engage nuts loaded into the clamp's side tabs.
 
-This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design. Physical pump fit, printed strength and slicing have not been verified.
+Check the port positions and the cable connector against your pump before printing. Physical fit and printed strength remain unverified.
 
 ![AI-generated CAD render: JT-500 pump in its holder](assembly/readme/hero.png)
 
@@ -24,16 +24,26 @@ Turn the pump through 180° to choose the outlet side. Each of the two 15.5 mm r
 
 The cover captures six M6 nuts on the 15 mm grid. Curved notches in the clamp leave 15 mm diameter clearance around the two M6 base holes at the flush edge.
 
+[Editable P1S project](working.3mf) · [Plate settings](plates.yaml) · [Parts CSV](assembly/parts.csv) · [Piece index](pieces.json)
+
+Bambu Studio 02.09.02.65 sliced three objects without plate warnings. The assembly colours identify the pieces. The supplied plate uses one PLA slot.
+
+| Replacement piece | Print one | Source | First used |
+| --- | --- | --- | --- |
+| [Retaining base](part_1/README.md) | [STL](part_1/3dpr.stl) | [SCAD](part_1/3dpr.scad) | Step 1 |
+| [Two-wall clamp](part_2/README.md) | [STL](part_2/3dpr.stl) | [SCAD](part_2/3dpr.scad) | Step 3 |
+| [Captive nut cover](part_3/README.md) | [STL](part_3/3dpr.stl) | [SCAD](part_3/3dpr.scad) | Step 6 |
+
 ## Parts
 
 ![AI-generated CAD render: printed parts and pump exploded along the assembly axis](render_exploded.png)
 
 | Hardware for one holder | Quantity | Catalogue identity | OOMP code |
 | --- | ---: | --- | --- |
-| [M3 x 16 mm countersunk](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length) | 6 | [hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length) | [5j422](https://oom.lt/a/5j422) |
-| [M3 hex nut](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3) | 6 | [hardware_nut_m3](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3) | [3vb5b](https://oom.lt/a/3vb5b) |
-| [M6 hex nut](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m6) | 6 | [hardware_nut_m6](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m6) | [hcps](https://oom.lt/a/hcps) |
-| [JT-500 pump](https://github.com/oomlout/oomp_motor_version_5/tree/main/parts/motor_pump_submersible_jt_500) | 1 | [motor_pump_submersible_jt_500](https://github.com/oomlout/oomp_motor_version_5/tree/main/parts/motor_pump_submersible_jt_500) | [46lm1](https://oom.lt/a/46lm1) |
+| [M3 x 16 mm countersunk](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length) | 6 | [hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length) | [5j422v](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length) |
+| [M3 hex nut](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3) | 6 | [hardware_nut_m3](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3) | [3vb5bz](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3) |
+| [M6 hex nut](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6) | 6 | [hardware_nut_m6](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6) | [hcpsye](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6) |
+| [JT-500 pump](https://github.com/oomlout/oomp_motor_version_5/tree/main/parts/motor_pump_submersible_jt_500) | 1 | [motor_pump_submersible_jt_500](https://github.com/oomlout/oomp_motor_version_5/tree/main/parts/motor_pump_submersible_jt_500) | [46lm1h](https://github.com/oomlout/oomp_motor_version_5/tree/main/parts/motor_pump_submersible_jt_500) |
 
 The table covers one complete holder and pump. Hose, electrical connections and fasteners for attaching the base to another structure are outside this inventory. Use ordinary hex nuts and measure countersunk screws including the head.
 
@@ -95,4 +105,4 @@ Pass the cable through the cover and lower it over the outlet, with the counters
 
 ### Regeneration
 
-Run `python action_make_holder.py` to rebuild CAD, run geometry checks, render the views and generate these instructions. The source text, part labels and six-step sequence are explicit dictionaries in `working_oomp_populate.py`, carried through `working_oomp.py` and `working_scad.py`. Run `python working_documentation.py --no-render` to recomposite the book from current, matching renders. [Build and validation notes](../../presentation/README.md).
+Run `python action_make_all.py --slice` for the complete build. Edit the [geometry](../../config/part_details/oobb_holder_motor_pump_submersible_jt_500/working.yaml) and [assembly sequence](../../config/part_details/oobb_holder_motor_pump_submersible_jt_500/assembly.yaml). [Build and validation notes](../../CATALOGUE_BUILD.md).

@@ -1,0 +1,65 @@
+[
+  {
+    "parent": "oobb_holder_motor_pump_submersible_jt_500",
+    "index": 1,
+    "role": "base",
+    "name": "Retaining base",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/1t3pfh_1",
+      "bip": "https://oom.lt/bip/comic_siege_will_involve_1",
+      "md5": "https://oom.lt/md5/2e5903_1",
+      "oomp": "https://oom.lt/oomp/oobb_holder_motor_pump_submersible_jt_500_1"
+    },
+    "quantity": 1,
+    "usage": "Print one black base, plate face down and four feet up. The two inward tongues support the rear housing. The centre relief and upper/lower windows clear the rear projections and admit water. OOBB holes beneath the clamp and nut tabs are omitted. The two M6 corner holes at the flush edge pass through the plate and feet. Curved notches in the clamp give each hole 15 mm diameter clearance. Four countersinks on the underside take the M3 x 16 mm clamp screws.",
+    "sha256": {
+      "3dpr.stl": "829c03c0316befe6ea85130650b2b98fb5f60b9db4ff4934a91d401cc918aa59",
+      "3dpr.scad": "ea29ed5245379b9d1a8a1a9153444e0b54533b1401f883542567fc1b05687aa6",
+      "3dpr.png": "485d6c27f6a319bb7e25bb5f30c8db59df62c72659e3346dcac1cff63d23f2e3"
+    }
+  },
+  {
+    "parent": "oobb_holder_motor_pump_submersible_jt_500",
+    "index": 2,
+    "role": "top",
+    "name": "Two-wall clamp",
+    "folder": "part_2",
+    "step": 3,
+    "links": {
+      "a": "https://oom.lt/a/1t3pfh_2",
+      "bip": "https://oom.lt/bip/comic_siege_will_involve_2",
+      "md5": "https://oom.lt/md5/2e5903_2",
+      "oomp": "https://oom.lt/oomp/oobb_holder_motor_pump_submersible_jt_500_2"
+    },
+    "quantity": 1,
+    "usage": "Print one teal clamp on the open side in the supplied orientation. The two walls connect the top plate to the local nut tabs. Slide four M3 nuts in from the outside edges. Route the outlet and cable through the two 15.5 mm openings before seating the clamp on the base.",
+    "sha256": {
+      "3dpr.stl": "ea58a7bb1de54b3380e8612c039ac4b6eb7af99cbad3933f0722ad9e690b9f28",
+      "3dpr.scad": "607d856d0061f63861387a050db0467047500447b14645a2c0a25bb3c14c397c",
+      "3dpr.png": "4054ff8983a45bd0d26035b2c67fa3284afcd6a27934b99be7532aa298975e7c"
+    }
+  },
+  {
+    "parent": "oobb_holder_motor_pump_submersible_jt_500",
+    "index": 3,
+    "role": "lid",
+    "name": "Captive nut cover",
+    "folder": "part_3",
+    "step": 6,
+    "links": {
+      "a": "https://oom.lt/a/1t3pfh_3",
+      "bip": "https://oom.lt/bip/comic_siege_will_involve_3",
+      "md5": "https://oom.lt/md5/2e5903_3",
+      "oomp": "https://oom.lt/oomp/oobb_holder_motor_pump_submersible_jt_500_3"
+    },
+    "quantity": 1,
+    "usage": "Print the black nut cover flat, with countersinks upward. It traps six M6 attachment nuts in the upper roof pockets. Two M3 fixing nuts slide into lower side slots beneath solid shoulders. Two M3 x 16 mm countersunk screws secure it between the M6 rows within the plate. All top openings are circular.",
+    "sha256": {
+      "3dpr.stl": "34caf57d0aad51b7586c1a2d126ac35c3155d3e543e63b112dd7bf80df8f006d",
+      "3dpr.scad": "3bde28e5774c77524c53c2f8dca73bf942e1f4d8cf7f6a35da571f94c373386f",
+      "3dpr.png": "73489992526869ea9a9f42e940de206a033fc6478294796feb5e28c31cf623ce"
+    }
+  }
+]

@@ -1,0 +1,22 @@
+parent: oobb_holder_motor_pump_submersible_jt_500
+index: 1
+role: base
+name: Retaining base
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/1t3pfh_1
+  bip: https://oom.lt/bip/comic_siege_will_involve_1
+  md5: https://oom.lt/md5/2e5903_1
+  oomp: https://oom.lt/oomp/oobb_holder_motor_pump_submersible_jt_500_1
+quantity: 1
+usage: Print one black base, plate face down and four feet up. The two inward tongues
+  support the rear housing. The centre relief and upper/lower windows clear the rear
+  projections and admit water. OOBB holes beneath the clamp and nut tabs are omitted.
+  The two M6 corner holes at the flush edge pass through the plate and feet. Curved
+  notches in the clamp give each hole 15 mm diameter clearance. Four countersinks
+  on the underside take the M3 x 16 mm clamp screws.
+sha256:
+  3dpr.stl: 829c03c0316befe6ea85130650b2b98fb5f60b9db4ff4934a91d401cc918aa59
+  3dpr.scad: ea29ed5245379b9d1a8a1a9153444e0b54533b1401f883542567fc1b05687aa6
+  3dpr.png: 485d6c27f6a319bb7e25bb5f30c8db59df62c72659e3346dcac1cff63d23f2e3

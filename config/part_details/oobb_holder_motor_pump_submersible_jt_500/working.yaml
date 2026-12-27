@@ -1,0 +1,121 @@
+attachment_nuts:
+- pos:
+  - -15
+  - -15
+  radius_name: m6
+- pos:
+  - -15
+  - 0
+  radius_name: m6
+- pos:
+  - -15
+  - 15
+  radius_name: m6
+- pos:
+  - 15
+  - -15
+  radius_name: m6
+- pos:
+  - 15
+  - 0
+  radius_name: m6
+- pos:
+  - 15
+  - 15
+  radius_name: m6
+axial_clearance: 0
+base_foot_height: 2.7
+base_window_clearance: 1
+clamp_corner_radius: 5
+corner_clearance_diameter: 15
+depth: 6
+dimension_note: Main envelope and 5.7 mm rear projection are dimensioned. Port centres,
+  fin footprints and body profile are approximate; physically check fit before final
+  printing.
+dimension_source: source_file/pump_dimension_reference.png
+foot_pitch: 60
+foot_radius: 4
+foot_size: 12
+height: 5
+lid_depth: 3
+lid_mount_positions:
+- - -16.5
+  - 7.5
+- - 16.5
+  - -7.5
+lid_nut_bottom: 2
+lid_screw_length: 16
+mount_x: 22.5
+mount_y: 7.5
+name: JT-500 two-wall holder - complete print set
+nut_height_from_foot: 6
+omit_covered_base_holes: true
+oobb_name: holder_motor_pump_submersible_jt_500
+oobb_type: holder_motor_pump_submersible_jt_500
+open_width: 28
+outlet_clearance_diameter: 15.5
+overhang: true
+piece: all
+prepare_print: true
+print_gap: 10
+pump_body_height: 38.33
+pump_body_length: 79.0
+pump_body_width: 33.43
+pump_fin_projection: 5.7
+pump_offset_y: 15
+pump_outlet_diameter: 11.9
+pump_outlet_projection: 21.2
+pump_outlet_xy:
+- 0
+- 9
+pump_outline_clearance: 3
+pump_rotation_z: 0
+pump_wire_xy:
+- 0
+- -9
+retainer_relief_diameter: 16
+retainer_span: 40
+retainer_width: 4
+run_scad: true
+run_solidcraft: working_scad
+screw_length: 16
+screw_radius_name: m3
+screw_tip_clearance: 2
+side_print_relief: false
+tab_corner_radius: 1
+tab_height: 14
+tab_inner_x: 18
+tab_outer_x: 28.5
+taxonomy_1: oobb
+taxonomy_2: holder_motor_pump_submersible_jt_500
+taxonomy_3: ''
+top_depth: 13
+top_height: 3
+top_width: 3
+width: 5
+wire_clearance_diameter: 15.5
+printed_pieces:
+- index: 1
+  role: base
+  name: Retaining base
+  quantity: 1
+  plate: 1
+  slot: 1
+  source: part_1/3dpr
+  step: 1
+- index: 2
+  role: top
+  name: Two-wall clamp
+  quantity: 1
+  plate: 1
+  slot: 1
+  source: part_2/3dpr
+  step: 3
+- index: 3
+  role: lid
+  name: Captive nut cover
+  quantity: 1
+  plate: 1
+  slot: 1
+  source: part_3/3dpr
+  step: 6

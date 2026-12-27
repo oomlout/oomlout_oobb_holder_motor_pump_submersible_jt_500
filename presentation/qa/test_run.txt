@@ -1,5 +1,7 @@
 directory does not exist
 test_explicit_true_keeps_independent_native_recipes_in_both_actions (test_build_entries.BuildEntryTests.test_explicit_true_keeps_independent_native_recipes_in_both_actions) ... ok
+test_holder_build_order (test_build_entries.BuildEntryTests.test_holder_build_order) ... ok
+test_holder_rejects_unmatched_filter (test_build_entries.BuildEntryTests.test_holder_rejects_unmatched_filter) ... ok
 test_invalid_solidcraft_mode_fails_before_actions_run (test_build_entries.BuildEntryTests.test_invalid_solidcraft_mode_fails_before_actions_run) ... ok
 test_make_all_preserves_explicit_export_opt_out (test_build_entries.BuildEntryTests.test_make_all_preserves_explicit_export_opt_out) ... ok
 test_make_all_preserves_explicit_native_opt_out (test_build_entries.BuildEntryTests.test_make_all_preserves_explicit_native_opt_out) ... ok
@@ -50,6 +52,6 @@ test_active_build_lock_prevents_all_deletion (test_solidcraft_cleanup.SolidCraft
 test_batch_preview_and_cleanup_preserve_unrelated_files (test_solidcraft_cleanup.SolidCraftCleanupTests.test_batch_preview_and_cleanup_preserve_unrelated_files) ... ok
 
 ----------------------------------------------------------------------
-Ran 45 tests in 19.192s
+Ran 47 tests in 6.719s
 
 OK

@@ -2,7 +2,7 @@
 
 > AI-generated CAD images and instructions. Errors possible.
 
-Physical pump fit, printed strength and slicing have not been verified.
+Physical fit and printed strength remain unverified.
 
 [Part README](README.md) · [PDF](assembly/assembly_instructions.pdf) · [Download offline HTML](assembly/assembly_instructions.html)
 

@@ -1,0 +1,75 @@
+project: JT-500 pump holder
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 69a94e84a8c270e79b8d6aefc2cc92f124b72fff7768ceb1bebafe952f475d37
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_holder_motor_pump_submersible_jt_500
+    name: JT-500 pump holder
+    source_stls:
+    - parts/oobb_holder_motor_pump_submersible_jt_500/part_1/3dpr.stl
+    - parts/oobb_holder_motor_pump_submersible_jt_500/part_2/3dpr.stl
+    - parts/oobb_holder_motor_pump_submersible_jt_500/part_3/3dpr.stl
+    source_sha256:
+    - 829c03c0316befe6ea85130650b2b98fb5f60b9db4ff4934a91d401cc918aa59
+    - ea58a7bb1de54b3380e8612c039ac4b6eb7af99cbad3933f0722ad9e690b9f28
+    - 34caf57d0aad51b7586c1a2d126ac35c3155d3e543e63b112dd7bf80df8f006d
+    objects:
+    - name: Retaining base
+      filament: 1
+    - name: Two-wall clamp
+      filament: 1
+    - name: Captive nut cover
+      filament: 1
+    printed_pieces: 3
+    notes: Base feet up, clamp on its open side and cover countersinks up. Check bridges.
+makerworld:
+  design_type: Original
+  model_name: JT-500 pump holder
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: JT-500 pump holder · 1
+    description: Catalogue plate 1. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+description: Mount a JT-500 submersible pump upright on a 5 × 5 OOBB base with the
+  outlet facing either way. Two ledges support the pump between its rear inlet openings,
+  leaving a water path underneath. The base, clamp and top cover print together as
+  three separate pieces.
+slice_validation:
+- file: working.3mf
+  sha256: 69a94e84a8c270e79b8d6aefc2cc92f124b72fff7768ceb1bebafe952f475d37
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 3
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6005774
+    warnings: ''
+    pause_after_mm: []

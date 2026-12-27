@@ -1,2 +1,18 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+*.3mf binary
+*.stl binary
+*.png binary
+*.pdf binary
+*.blend binary
+*.html text eol=lf
+*.csv text eol=lf
+/config/**/*.yaml text eol=lf
+/working_scad.py text eol=lf
+/working_oomp_populate.py text eol=lf
+/working_populate.py text eol=lf
+/components/instructions/render.py text eol=lf
+/components/presentation/blender_scene.py text eol=lf
+/parts/**/part_*/3dpr.scad text eol=lf
+# Match the original SVG bytes recorded by the assembly renderer.
+/source_file/oomlout_logo_unshaded_original.svg text eol=crlf

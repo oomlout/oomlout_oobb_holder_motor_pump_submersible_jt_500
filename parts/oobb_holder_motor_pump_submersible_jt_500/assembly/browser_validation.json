@@ -3,11 +3,11 @@
   "browser": "Edge Chromium headless",
   "offline": true,
   "checks": [
-    "start at steps 1-4",
+    "cover, PDF and CSV downloads, step deep link",
     "page navigation",
     "A4 landscape print",
     "zoom and pan",
-    "hardware links",
+    "piece and hardware links",
     "fullscreen",
     "endpoints",
     "pointer swipe",

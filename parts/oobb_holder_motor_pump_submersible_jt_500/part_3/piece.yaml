@@ -1,0 +1,20 @@
+parent: oobb_holder_motor_pump_submersible_jt_500
+index: 3
+role: lid
+name: Captive nut cover
+folder: part_3
+step: 6
+links:
+  a: https://oom.lt/a/1t3pfh_3
+  bip: https://oom.lt/bip/comic_siege_will_involve_3
+  md5: https://oom.lt/md5/2e5903_3
+  oomp: https://oom.lt/oomp/oobb_holder_motor_pump_submersible_jt_500_3
+quantity: 1
+usage: Print the black nut cover flat, with countersinks upward. It traps six M6 attachment
+  nuts in the upper roof pockets. Two M3 fixing nuts slide into lower side slots beneath
+  solid shoulders. Two M3 x 16 mm countersunk screws secure it between the M6 rows
+  within the plate. All top openings are circular.
+sha256:
+  3dpr.stl: 34caf57d0aad51b7586c1a2d126ac35c3155d3e543e63b112dd7bf80df8f006d
+  3dpr.scad: 3bde28e5774c77524c53c2f8dca73bf942e1f4d8cf7f6a35da571f94c373386f
+  3dpr.png: 73489992526869ea9a9f42e940de206a033fc6478294796feb5e28c31cf623ce

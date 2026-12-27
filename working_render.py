@@ -14,7 +14,7 @@ def main(**kwargs):
     render = kwargs.get("render", True)
 
     import working_verify
-    if not blender:
+    if render and not blender:
         raise RuntimeError("Install Blender or pass blender=path_to_executable")
     records = working_verify.discover(root=root)
     base = records[0]
@@ -47,6 +47,8 @@ def main(**kwargs):
         })
     for path in [Path(job["base"]), Path(job["pump"]), Path(job["lid"])] + [Path(r["mesh"]) for r in job["holders"]]:
         job["source_hashes"][path.relative_to(root).as_posix()] = hashlib.sha256(path.read_bytes()).hexdigest()
+    for source in ("components/presentation/blender_scene.py", "config/part_details/"+base["folder"].name+"/working.yaml"):
+        job["source_hashes"][source] = hashlib.sha256((root/source).read_bytes()).hexdigest()
     job_path = work / "render_job.json"
     job_path.write_text(json.dumps(job, indent=2) + "\n")
     if render:
@@ -54,7 +56,6 @@ def main(**kwargs):
                         "--python", str(root / "components/presentation/blender_scene.py"),
                         "--", str(job_path)], check=True, cwd=root)
     render_inlet_sections(folder=base["folder"], pump=job["pump"], details=base["details"])
-    write_notes(root=root, job=job)
     validate_outputs(root=root, job=job)
 
 
@@ -114,12 +115,6 @@ def render_inlet_sections(**kwargs):
     plt.close(figure)
 
 
-def write_notes(**kwargs):
-    root = Path(kwargs.get("root", Path(__file__).resolve().parent))
-    import working_documentation
-    working_documentation.write_readmes(root=root)
-
-
 def validate_outputs(**kwargs):
     root = Path(kwargs.get("root", Path(__file__).resolve().parent))
     job = kwargs["job"]
@@ -130,14 +125,15 @@ def validate_outputs(**kwargs):
         raise ValueError("Presentation meshes are stale; rerun with render=True")
     if len(manifest["renders"]) != 6:
         raise ValueError("Expected six holder presentation views")
+    folder = Path(job["base_folder"])
     for entry in manifest["renders"]:
-        with Image.open(entry["output"]) as img:
+        with Image.open(folder/Path(entry["output"]).name) as img:
             img.verify()
-    if not Path(manifest["scene_file"]).is_file():
+    if not Path(job["scene_file"]).is_file():
         raise ValueError("Editable Blender study was not saved")
     (root / "presentation/qa/presentation_validation.json").write_text(json.dumps({
         "status": "passed", "renders": 6,
-        "editable_scene": manifest["scene_file"], "mesh_hashes_match": True,
+        "editable_scene": "presentation/scenes/jt500_holder.blend", "mesh_hashes_match": True,
     }, indent=2) + "\n")
 
 

@@ -1,16 +1,21 @@
 {
   "source_hashes": {
-    "working_oomp_populate.py": "8db0563003814f0440b70cacc05ff37c7d3a1480654a86fa68abf8edc6e18446",
-    "working_scad.py": "b4f10a5fa463f72a6bb40971a866705446d6ffa1a1406c43fc60f28fb955df6e",
-    "working_documentation.py": "6d721d2f5e5e600af22e18356f8d70dbadf6118c265fcc6aad32b33c4e72a26c",
-    "components/instructions/render.py": "525e65308a242ab1059f7e13a0390adf6f474086b5c2108b154f7018c7824817",
-    "components/presentation/blender_scene.py": "1e48ce35b78094aea56f1006ec4f6b05a6fd4edcc992646cfebc9b425126c5d5",
+    "config/part_details/oobb_holder_motor_pump_submersible_jt_500/working.yaml": "9a95640e2badf70d31371f8bd375f14ea134907f0397104d6666f4ba6e67b54e",
+    "config/part_details/oobb_holder_motor_pump_submersible_jt_500/assembly.yaml": "47b03ce5d2de25de28032a092a80b822c31d66ed77421f7f32669f6a84d96d15",
+    "working_scad.py": "25c97cc74dae0401c3a2508fa613d38aa8b2af4af6db9782f393f5dc81f7bb67",
+    "components/instructions/render.py": "a733511a97c8c7bca9ffd573493cffbdfa40fddd083046cabf96ebcc9c390669",
+    "components/presentation/blender_scene.py": "1f3da758095285f40da977bac62d2eafb9f249b51e58dba76fed19d1264f9af8",
     "source_file/oomlout_logo_unshaded_original.svg": "72918ba326599a1e6ae495ae4cabb51cc7a462035d35ee30de984229e30d9d67",
     "parts/oobb_holder_motor_pump_submersible_jt_500/3dpr.stl": "911cef104122cff9ce1a2a2519671477aca0ea67eda925940e55fa1f2db93233",
     "parts/oobb_holder_motor_pump_submersible_jt_500/render/mesh_cache/base.stl": "829c03c0316befe6ea85130650b2b98fb5f60b9db4ff4934a91d401cc918aa59",
     "parts/oobb_holder_motor_pump_submersible_jt_500/render/mesh_cache/top.stl": "ea58a7bb1de54b3380e8612c039ac4b6eb7af99cbad3933f0722ad9e690b9f28",
     "parts/oobb_holder_motor_pump_submersible_jt_500/render/mesh_cache/lid.stl": "34caf57d0aad51b7586c1a2d126ac35c3155d3e543e63b112dd7bf80df8f006d",
-    "source_file/pump_reference.stl": "4c93650bd4c8f0e9f691f2c895e2c6fe59c4664f8a3fa50769a72f15f043a404"
+    "source_file/pump_reference.stl": "4c93650bd4c8f0e9f691f2c895e2c6fe59c4664f8a3fa50769a72f15f043a404",
+    "parts/oobb_holder_motor_pump_submersible_jt_500/assembly/render/screw.scad": "bbac5242b3f55a7e1c7983b3fba342506fefffa21287fc8afcadc94e9bec1f5c",
+    "parts/oobb_holder_motor_pump_submersible_jt_500/assembly/render/capscrew.scad": "bbac5242b3f55a7e1c7983b3fba342506fefffa21287fc8afcadc94e9bec1f5c",
+    "parts/oobb_holder_motor_pump_submersible_jt_500/assembly/render/nut.scad": "fec6da7e5a0ab5940ba78fc600c84389c89b186c1778089b559d1a6ce2c7b7b2",
+    "parts/oobb_holder_motor_pump_submersible_jt_500/assembly/render/m3nut.scad": "fec6da7e5a0ab5940ba78fc600c84389c89b186c1778089b559d1a6ce2c7b7b2",
+    "parts/oobb_holder_motor_pump_submersible_jt_500/assembly/render/m6nut.scad": "a5d20c2897f2b01ee7493ab6c7647714ad14674d1106676682b3f585e699baac"
   },
   "renders": [
     {

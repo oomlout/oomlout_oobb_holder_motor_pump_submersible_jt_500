@@ -67,7 +67,12 @@ class PumpGeometryTests(unittest.TestCase):
         self.assertEqual(len(self.records), 1)
         self.assertEqual(self.records[0]['details']['piece'], 'all')
         self.assertEqual(len(list((ROOT / 'parts_source').glob('*/working.yaml'))), 1)
-        self.assertEqual(len(list((ROOT / 'parts').rglob('3dpr.stl'))), 1)
+        folder = self.base_record['folder']
+        expected = {folder/'3dpr.stl'} | {folder/f'part_{i}/3dpr.stl' for i in range(1,4)}
+        self.assertEqual(set((ROOT/'parts').rglob('3dpr.stl')), expected)
+        for number, role in enumerate(('base','top','lid'), 1):
+            self.assertEqual((folder/f'part_{number}/3dpr.stl').read_bytes(),
+                             (folder/f'render/mesh_cache/{role}.stl').read_bytes())
         self.assertEqual(len(self.holders), 1)
         for record in self.records:
             self.assertEqual(record['details']['screw_length'], 16)

@@ -27,11 +27,30 @@ def run_entry(filename, **kwargs):
     modules = {name: record(name) for name in BACKENDS}
     modules["working"] = load("working.py")
     with patch.dict(sys.modules, modules):
-        load(filename).main(**kwargs)
+        module = load(filename)
+        if filename == "action_make_all.py":
+            module.run_backends(**kwargs)
+        else:
+            module.main(**kwargs)
     return calls
 
 
 class BuildEntryTests(unittest.TestCase):
+    def test_holder_build_order(self):
+        calls = []
+        names = ("working_verify", "working_3mf", "working_render", "working_documentation", "working_validate")
+        modules = {name: SimpleNamespace(main=lambda name=name, **kw: calls.append((name, kw))) for name in names}
+        with patch.dict(sys.modules, modules):
+            load("action_make_all.py").main(check_browser=False, slice_profiles=True, render=False)
+        self.assertEqual([name for name, kw in calls], list(names))
+        self.assertTrue(calls[1][1]["slice_profiles"])
+        self.assertFalse(calls[2][1]["render"])
+        self.assertTrue(calls[4][1]["require_slice"])
+
+    def test_holder_rejects_unmatched_filter(self):
+        with self.assertRaises(ValueError):
+            load("action_make_all.py").main(filter="unrelated")
+
     def test_make_all_runs_both_backends_after_population(self):
         calls = run_entry("action_make_all.py")
         self.assertEqual([name for name, _ in calls], list(BACKENDS))

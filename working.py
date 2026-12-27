@@ -1,27 +1,9 @@
 import copy
 
 def main(**kwargs):
-    run_oomp_populate = kwargs.get("run_oomp_populate", True)
-    #run_oomp_populate = False
-    kwargs["run_oomp_populate"] = run_oomp_populate
+    from action_make_all import main as build
+    return build(**kwargs)
 
-    run_oomp = kwargs.get("run_oomp", True)
-    #run_oomp = False
-    kwargs["run_oomp"] = run_oomp
-
-    run_scad = kwargs.get("run_scad", True)
-    #run_scad = False
-    kwargs["run_scad"] = run_scad
-
-    run_action = kwargs.get("run_action", True)
-    #run_action = False
-    kwargs["run_action"] = run_action
-
-    generate_stl = kwargs.get("generate_stl", False)
-    #generate_stl = True
-    kwargs["generate_stl"] = generate_stl
-
-    run(**kwargs)
 
 def run(**kwargs):
 
@@ -78,6 +60,6 @@ def run(**kwargs):
 
 
 
-if __name__ == '__main__':
-    kwargs = {}
-    main(**kwargs)
+if __name__ == "__main__":
+    from action_make_all import cli
+    cli()

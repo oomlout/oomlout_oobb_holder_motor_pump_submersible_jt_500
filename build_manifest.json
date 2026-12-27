@@ -1,8 +1,11 @@
 {
   "source_sha256": {
-    "working_scad.py": "b4f10a5fa463f72a6bb40971a866705446d6ffa1a1406c43fc60f28fb955df6e",
-    "working_oomp_populate.py": "8db0563003814f0440b70cacc05ff37c7d3a1480654a86fa68abf8edc6e18446",
-    "source_file/pump_reference.stl": "4c93650bd4c8f0e9f691f2c895e2c6fe59c4664f8a3fa50769a72f15f043a404"
+    "working_scad.py": "25c97cc74dae0401c3a2508fa613d38aa8b2af4af6db9782f393f5dc81f7bb67",
+    "working_oomp_populate.py": "792d32414943aaf99de5a358dd05fe540a0ae4b7fec86c791b46c68d20bcb633",
+    "working_populate.py": "5aee6a7a71886fc6ab0af5808cae1c46961b5413009f73e8a946cf61a59f66b2",
+    "source_file/pump_reference.stl": "4c93650bd4c8f0e9f691f2c895e2c6fe59c4664f8a3fa50769a72f15f043a404",
+    "config/part_details/oobb_holder_motor_pump_submersible_jt_500/working.yaml": "9a95640e2badf70d31371f8bd375f14ea134907f0397104d6666f4ba6e67b54e",
+    "config/part_details/oobb_holder_motor_pump_submersible_jt_500/assembly.yaml": "47b03ce5d2de25de28032a092a80b822c31d66ed77421f7f32669f6a84d96d15"
   },
   "parts": [
     {

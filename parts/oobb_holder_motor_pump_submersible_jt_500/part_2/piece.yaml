@@ -1,0 +1,20 @@
+parent: oobb_holder_motor_pump_submersible_jt_500
+index: 2
+role: top
+name: Two-wall clamp
+folder: part_2
+step: 3
+links:
+  a: https://oom.lt/a/1t3pfh_2
+  bip: https://oom.lt/bip/comic_siege_will_involve_2
+  md5: https://oom.lt/md5/2e5903_2
+  oomp: https://oom.lt/oomp/oobb_holder_motor_pump_submersible_jt_500_2
+quantity: 1
+usage: Print one teal clamp on the open side in the supplied orientation. The two
+  walls connect the top plate to the local nut tabs. Slide four M3 nuts in from the
+  outside edges. Route the outlet and cable through the two 15.5 mm openings before
+  seating the clamp on the base.
+sha256:
+  3dpr.stl: ea58a7bb1de54b3380e8612c039ac4b6eb7af99cbad3933f0722ad9e690b9f28
+  3dpr.scad: 607d856d0061f63861387a050db0467047500447b14645a2c0a25bb3c14c397c
+  3dpr.png: 4054ff8983a45bd0d26035b2c67fa3284afcd6a27934b99be7532aa298975e7c

@@ -1,5 +1,6 @@
 """Exercise the offline instruction viewer and render README previews in Edge."""
 import json
+import os
 from pathlib import Path
 
 
@@ -19,16 +20,24 @@ def main(**kwargs):
         sheet = page.locator("#page")
         selector = page.locator("#jump")
         sheet.evaluate("img => img.decode()")
-        assert selector.input_value() == "page-03"
+        assert selector.input_value() == "page-01"
+        assert "Cover" in sheet.get_attribute("alt")
+        page.screenshot(path=str(folder / "viewer_cover.png"))
+        for label, filename in (("Save PDF","assembly_instructions.pdf"), ("Parts CSV","parts.csv")):
+            with page.expect_download() as pending:
+                page.get_by_role("button", name=label).click()
+            assert pending.value.path().read_bytes() == (folder/filename).read_bytes()
+        page.goto((folder / "assembly_instructions.html").as_uri()+"#step-1")
+        page.wait_for_function("document.querySelector('#jump').value === 'page-04'")
+        sheet.evaluate("img => img.decode()")
         assert "Steps 1-4" in sheet.get_attribute("alt")
         assert page.locator(".print-page").count() == 8
         page.screenshot(path=str(folder / "viewer_desktop.png"))
         page.keyboard.press("ArrowRight")
         assert "Steps 5-6" in sheet.get_attribute("alt")
         sheet.evaluate("img => img.decode()")
-        page.screenshot(path=str(folder / "viewer_cover.png"))
-        selector.select_option("page-07")
-        assert page.locator('#links a[href^="https://oom.lt/a/"]').count() == 4
+        selector.select_option("page-03")
+        assert page.locator('#links a[href^="https://github.com/oomlout/"]').count() == 7
         page.locator("#fullscreen").click()
         assert page.evaluate("!!document.fullscreenElement")
         page.locator("#fullscreen").click()
@@ -56,7 +65,7 @@ def main(**kwargs):
         assert selector.input_value() == "page-04"
         for label, source in [("project", root / "README.md"), ("assembly", folder.parent / "README.md")]:
             body = markdown.markdown(source.read_text(encoding="utf-8"), extensions=["tables"])
-            html = '<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><base href="' + source.parent.as_uri() + '/"><style>body{max-width:980px;margin:30px auto;padding:0 20px;font:16px/1.5 Arial}img{max-width:100%;height:auto}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #ddd;padding:8px}a{color:#0969da}</style></head><body>' + body + '</body></html>'
+            html = '<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><base href="' + Path(os.path.relpath(source.parent, folder)).as_posix() + '/"><style>body{max-width:980px;margin:30px auto;padding:0 20px;font:16px/1.5 Arial}img{max-width:100%;height:auto}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #ddd;padding:8px}a{color:#0969da}</style></head><body>' + body + '</body></html>'
             preview = folder / (label + "_readme_preview.html")
             preview.write_text(html, encoding="utf-8")
             page.set_viewport_size({"width": 1200, "height": 900})
@@ -69,7 +78,7 @@ def main(**kwargs):
         browser.close()
     assert not errors, errors
     report = {"status": "passed", "browser": "Edge Chromium headless", "offline": True,
-              "checks": ["start at steps 1-4", "page navigation", "A4 landscape print", "zoom and pan", "hardware links", "fullscreen",
+              "checks": ["cover, PDF and CSV downloads, step deep link", "page navigation", "A4 landscape print", "zoom and pan", "piece and hardware links", "fullscreen",
                          "endpoints", "pointer swipe", "390px mobile layout", "README images at desktop/mobile"],
               "page_errors": errors}
     (folder / "browser_validation.json").write_text(json.dumps(report, indent=2))

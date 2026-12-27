@@ -5,7 +5,9 @@
     "parts/oobb_holder_motor_pump_submersible_jt_500/render/mesh_cache/base.stl": "829c03c0316befe6ea85130650b2b98fb5f60b9db4ff4934a91d401cc918aa59",
     "source_file/pump_reference.stl": "4c93650bd4c8f0e9f691f2c895e2c6fe59c4664f8a3fa50769a72f15f043a404",
     "parts/oobb_holder_motor_pump_submersible_jt_500/render/mesh_cache/lid.stl": "34caf57d0aad51b7586c1a2d126ac35c3155d3e543e63b112dd7bf80df8f006d",
-    "parts/oobb_holder_motor_pump_submersible_jt_500/render/mesh_cache/top.stl": "ea58a7bb1de54b3380e8612c039ac4b6eb7af99cbad3933f0722ad9e690b9f28"
+    "parts/oobb_holder_motor_pump_submersible_jt_500/render/mesh_cache/top.stl": "ea58a7bb1de54b3380e8612c039ac4b6eb7af99cbad3933f0722ad9e690b9f28",
+    "components/presentation/blender_scene.py": "1f3da758095285f40da977bac62d2eafb9f249b51e58dba76fed19d1264f9af8",
+    "config/part_details/oobb_holder_motor_pump_submersible_jt_500/working.yaml": "9a95640e2badf70d31371f8bd375f14ea134907f0397104d6666f4ba6e67b54e"
   },
   "renders": [
     {

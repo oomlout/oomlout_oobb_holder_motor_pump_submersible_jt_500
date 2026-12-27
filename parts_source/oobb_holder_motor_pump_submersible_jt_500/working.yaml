@@ -1,4 +1,4 @@
-attachment_nuts:
+attachment_nuts: &id001
 - pos:
   - -15
   - -15
@@ -34,10 +34,8 @@ dimension_note: Main envelope and 5.7 mm rear projection are dimensioned. Port c
   printing.
 dimension_source: source_file/pump_dimension_reference.png
 documentation:
-  ai_message: This is an entirely AI-generated coding project. The source code is
-    largely unreadable by humans, but usable generated files are included. It is published
-    so others can use their own AI tools to understand, modify and regenerate the
-    design.
+  ai_message: Check the port positions and the cable connector against your pump before
+    printing.
   book:
     cover_subtitle: 5 x 5 OOBB base / M3 x 16 mm screws
     cover_title: JT-500 pump holder
@@ -53,20 +51,23 @@ documentation:
       M3 fixing nuts.'
     - 'Top openings: 15.5 mm for the outlet and cable; route the free cable end before
       lowering the clamp.'
-    - 'One print file: base face down, clamp on its open side, cover flat with countersinks
-      upward.'
+    - Print one set or replace individual pieces. Put the base feet up, the clamp
+      on its open side and the cover countersinks up.
     - Either pump orientation fits. Two 4 mm wide tongues support the rear housing
       between the inlet openings.
-    - 'Regenerate CAD, renders and instructions: python action_make_holder.py'
+    - Rebuild with python action_make_all.py
     - See Assembly in the part README for the numbered steps and fit checks.
-    - AI-generated CAD images and instructions. Errors possible. Physical fit and
-      slicing unverified.
+    - Check the fit with your pump. Physical fit and strength remain unverified.
     details_title: Project details
+    front_caption: Check the outlet and cable above the cover.
     hardware_title: Hardware
+    holder_url: https://github.com/oomlout/oomlout_oobb_holder_motor_pump_submersible_jt_500/tree/main/parts/oobb_holder_motor_pump_submersible_jt_500
     logo_svg: source_file/oomlout_logo_unshaded_original.svg
     logo_symbol_subpaths: 3
+    parts_title: Parts
     project_name: oomlout_oobb_holder_motor_pump_submersible_jt_500
     project_url: https://github.com/oomlout/oomlout_oobb_holder_motor_pump_submersible_jt_500
+    rear_caption: Check the inlet openings below the base.
     signature_pages: 4
     summary_description: Completed edge-aligned JT-500 holder with its captive-nut
       cover.
@@ -75,14 +76,14 @@ documentation:
     summary_view: book_cover
     viewer_enabled: true
     viewer_layout: a4-landscape-four-step
-    viewer_start: page-03
+    viewer_start: page-01
     viewer_url: ''
   configuration_title: M3 x 16 mm / JT-500
   creator_name: Oomlout
   creator_url: https://github.com/oomlout
-  credit: Documentation follows Oomlout's wave-drive assembly book and OOBB presentation
-    conventions; the pump fit follows the supplied JT-500 dimension drawing.
-  credit_url: https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_wave_drive_version_5
+  credit: The holder follows the OOBB presentation and assembly conventions and the
+    supplied JT-500 dimension drawing.
+  credit_url: https://github.com/oomlout/oomlout_oobb_version_5
   description: Mount a JT-500 submersible pump upright on a 5 × 5 OOBB base with the
     outlet facing either way. Two ledges support the pump between its rear inlet openings,
     leaving a water path underneath. The base, clamp and top cover print together
@@ -118,7 +119,7 @@ documentation:
       before seating the clamp on the base.
   parts:
     base:
-      id: oobb_holder_motor_pump_submersible_jt_500__base
+      id: oobb_holder_motor_pump_submersible_jt_500/part_1
       name: Retaining base
       printed: true
       quantity: 1
@@ -130,26 +131,26 @@ documentation:
       printed: false
       quantity: 2
     lid:
-      id: oobb_holder_motor_pump_submersible_jt_500__lid
+      id: oobb_holder_motor_pump_submersible_jt_500/part_3
       name: Captive nut cover
       printed: true
       quantity: 1
     m3nut:
-      catalogue_url: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3
+      catalogue_url: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3
       detail: Cover-fixing nuts in the lower roof side slots.
       id: hardware_nut_m3
       name: M3 hex nut
       printed: false
       quantity: 2
     m6nut:
-      catalogue_url: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m6
+      catalogue_url: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6
       detail: Six accessible top attachment nuts on the 15 mm grid.
       id: hardware_nut_m6
       name: M6 hex nut
       printed: false
       quantity: 6
     nut:
-      catalogue_url: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3
+      catalogue_url: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3
       detail: Ordinary hex nut, not a nylon-insert locknut.
       id: hardware_nut_m3
       name: M3 hex nut
@@ -171,11 +172,11 @@ documentation:
       printed: false
       quantity: 4
     top:
-      id: oobb_holder_motor_pump_submersible_jt_500__top
+      id: oobb_holder_motor_pump_submersible_jt_500/part_2
       name: Two-wall clamp
       printed: true
       quantity: 1
-  physical_status: Physical pump fit, printed strength and slicing have not been verified.
+  physical_status: Physical fit and printed strength remain unverified.
   preparation:
   - 'Print the single 3dpr.stl once: it contains the base, clamp and top cover, separated
     by 10 mm on the bed. Keep all three pieces separate. The assembly.scad file shows
@@ -384,7 +385,7 @@ foot_radius: 4
 foot_size: 12
 height: 5
 lid_depth: 3
-lid_mount_positions:
+lid_mount_positions: &id002
 - - -16.5
   - 7.5
 - - 16.5
@@ -397,31 +398,7 @@ name: JT-500 two-wall holder - complete print set
 nut_height_from_foot: 6
 omit_covered_base_holes: true
 oobb_details:
-  attachment_nuts:
-  - pos:
-    - -15
-    - -15
-    radius_name: m6
-  - pos:
-    - -15
-    - 0
-    radius_name: m6
-  - pos:
-    - -15
-    - 15
-    radius_name: m6
-  - pos:
-    - 15
-    - -15
-    radius_name: m6
-  - pos:
-    - 15
-    - 0
-    radius_name: m6
-  - pos:
-    - 15
-    - 15
-    radius_name: m6
+  attachment_nuts: *id001
   axial_clearance: 0
   base_foot_height: 2.7
   base_window_clearance: 1
@@ -437,11 +414,7 @@ oobb_details:
   foot_size: 12
   height: 5
   lid_depth: 3
-  lid_mount_positions:
-  - - -16.5
-    - 7.5
-  - - 16.5
-    - -7.5
+  lid_mount_positions: *id002
   lid_nut_bottom: 2
   lid_screw_length: 16
   mount_x: 22.5
@@ -457,6 +430,31 @@ oobb_details:
   piece: all
   prepare_print: true
   print_gap: 10
+  printed_pieces: &id003
+  - index: 1
+    name: Retaining base
+    plate: 1
+    quantity: 1
+    role: base
+    slot: 1
+    source: part_1/3dpr
+    step: 1
+  - index: 2
+    name: Two-wall clamp
+    plate: 1
+    quantity: 1
+    role: top
+    slot: 1
+    source: part_2/3dpr
+    step: 3
+  - index: 3
+    name: Captive nut cover
+    plate: 1
+    quantity: 1
+    role: lid
+    slot: 1
+    source: part_3/3dpr
+    step: 6
   pump_body_height: 38.33
   pump_body_length: 79.0
   pump_body_width: 33.43
@@ -464,12 +462,12 @@ oobb_details:
   pump_offset_y: 15
   pump_outlet_diameter: 11.9
   pump_outlet_projection: 21.2
-  pump_outlet_xy:
+  pump_outlet_xy: &id004
   - 0
   - 9
   pump_outline_clearance: 3
   pump_rotation_z: 0
-  pump_wire_xy:
+  pump_wire_xy: &id005
   - 0
   - -9
   retainer_relief_diameter: 16
@@ -501,6 +499,7 @@ overhang: true
 piece: all
 prepare_print: true
 print_gap: 10
+printed_pieces: *id003
 pump_body_height: 38.33
 pump_body_length: 79.0
 pump_body_width: 33.43
@@ -508,14 +507,10 @@ pump_fin_projection: 5.7
 pump_offset_y: 15
 pump_outlet_diameter: 11.9
 pump_outlet_projection: 21.2
-pump_outlet_xy:
-- 0
-- 9
+pump_outlet_xy: *id004
 pump_outline_clearance: 3
 pump_rotation_z: 0
-pump_wire_xy:
-- 0
-- -9
+pump_wire_xy: *id005
 retainer_relief_diameter: 16
 retainer_span: 40
 retainer_width: 4
