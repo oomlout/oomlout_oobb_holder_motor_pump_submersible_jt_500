@@ -1,0 +1,57 @@
+{
+  "home": "README.md",
+  "id": "oobb_holder_motor_pump_submersible_jt_500",
+  "example": "a pump with its hose fitted",
+  "purpose": "Support a JT-500 pump upright on an OOBB base. The two roof openings let you reverse the pump to suit the hose route.",
+  "caption": "The blue outlet hose and black lead pass through separate openings in the top of the holder. The bench view shows the dry assembly.",
+  "check": "Check the 15.5 mm roof openings against the outlet and cable connector. Keep the inlet slots clear.",
+  "verify": "Confirm the pump orientation and that the support ledges land between inlet slots. Check the 3 mm space below the fins.",
+  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
+  "source": "To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository root. This updates published files and can also refresh shared indexes.",
+  "photo": "",
+  "photo_path": null,
+  "links": [
+    [
+      "parts/oobb_holder_motor_pump_submersible_jt_500/",
+      "Example design"
+    ],
+    [
+      "parts/oobb_holder_motor_pump_submersible_jt_500/working.3mf",
+      "Print project"
+    ],
+    [
+      "parts/oobb_holder_motor_pump_submersible_jt_500/3dpr.stl",
+      "Print layout"
+    ],
+    [
+      "parts/oobb_holder_motor_pump_submersible_jt_500/assembly/assembly_instructions.html",
+      "Offline guide"
+    ],
+    [
+      "parts/oobb_holder_motor_pump_submersible_jt_500/assembly/assembly_instructions.pdf",
+      "Assembly PDF"
+    ],
+    [
+      "navigation_oobb/",
+      "Browse sizes"
+    ]
+  ],
+  "mode": "design",
+  "image": "showcase/in-use.jpg",
+  "scene": "showcase/workshop.blend",
+  "render": [
+    "blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "-t",
+    "8",
+    "-P",
+    "showcase/studio.py"
+  ],
+  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · AI-generated CAD illustration. Check physical fit before use.",
+  "extra": [],
+  "exclude": []
+}

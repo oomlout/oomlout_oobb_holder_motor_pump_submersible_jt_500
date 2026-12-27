@@ -1,5 +1,19 @@
 # JT-500 pump holder
 
+<!-- workshop:start -->
+Support a JT-500 pump upright on an OOBB base. The two roof openings let you reverse the pump to suit the hose route.
+
+[Example design](parts/oobb_holder_motor_pump_submersible_jt_500/) · [Print project](parts/oobb_holder_motor_pump_submersible_jt_500/working.3mf) · [Print layout](parts/oobb_holder_motor_pump_submersible_jt_500/3dpr.stl) · [Offline guide](parts/oobb_holder_motor_pump_submersible_jt_500/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_holder_motor_pump_submersible_jt_500/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![a pump with its hose fitted](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*The blue outlet hose and black lead pass through separate openings in the top of the holder. The bench view shows the dry assembly.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Check the 15.5 mm roof openings against the outlet and cable connector. Keep the inlet slots clear.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 Mount a JT-500 submersible pump upright on a 5 × 5 OOBB base with the outlet facing either way. Two ledges support the pump between its rear inlet openings, leaving a water path underneath. The base, clamp and top cover print together as three separate pieces.
 
 The design uses [OOBB conventions](https://github.com/oomlout/oomlout_oobb_version_5) and the [supplied JT-500 drawing](source_file/pump_dimension_reference.png). [Build from source](CATALOGUE_BUILD.md).
