@@ -3,7 +3,7 @@
 <!-- workshop:start -->
 Support a JT-500 pump upright on an OOBB base. The two roof openings let you reverse the pump to suit the hose route.
 
-[Example design](parts/oobb_holder_motor_pump_submersible_jt_500/) · [Print project](parts/oobb_holder_motor_pump_submersible_jt_500/working.3mf) · [Print layout](parts/oobb_holder_motor_pump_submersible_jt_500/3dpr.stl) · [Offline guide](parts/oobb_holder_motor_pump_submersible_jt_500/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_holder_motor_pump_submersible_jt_500/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+[Example design](parts/oobb_holder_motor_pump_submersible_jt_500/) · [Print project](parts/oobb_holder_motor_pump_submersible_jt_500/working.3mf) · [Print layout](parts/oobb_holder_motor_pump_submersible_jt_500/3dpr.stl) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_holder_motor_pump_submersible_jt_500/parts/oobb_holder_motor_pump_submersible_jt_500/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_holder_motor_pump_submersible_jt_500/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
 
 [![a pump with its hose fitted](showcase/in-use.jpg)](showcase/workshop.blend)
 

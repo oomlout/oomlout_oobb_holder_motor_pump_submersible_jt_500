@@ -1,7 +1,7 @@
 # JT-500 holder - M3 x 16 mm
 
 <!-- workshop:start -->
-[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_holder_motor_pump_submersible_jt_500/parts/oobb_holder_motor_pump_submersible_jt_500/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
 
 **Before you print** — Check the 15.5 mm roof openings against the outlet and cable connector. Keep the inlet slots clear.
 
@@ -18,7 +18,7 @@ Check the port positions and the cable connector against your pump before printi
 
 ![AI-generated CAD render: JT-500 pump in its holder](assembly/readme/hero.png)
 
-[Project](../../README.md) · [Assembly booklet PDF](assembly/assembly_instructions.pdf) · [Download offline HTML](assembly/assembly_instructions.html) · [Jump to assembly](#assembly)
+[Project](../../README.md) · [Assembly booklet PDF](assembly/assembly_instructions.pdf) · [Download offline HTML](https://oomlout.github.io/oomlout_oobb_holder_motor_pump_submersible_jt_500/parts/oobb_holder_motor_pump_submersible_jt_500/assembly/assembly_instructions.html) · [Jump to assembly](#assembly)
 
 ## Details
 
@@ -57,7 +57,7 @@ The table covers one complete holder and pump. Hose, electrical connections and 
 
 ## Assembly
 
-[Download the offline page viewer](assembly/assembly_instructions.html) · [Download the A4 booklet](assembly/assembly_instructions.pdf)
+[Download the offline page viewer](https://oomlout.github.io/oomlout_oobb_holder_motor_pump_submersible_jt_500/parts/oobb_holder_motor_pump_submersible_jt_500/assembly/assembly_instructions.html) · [Download the A4 booklet](assembly/assembly_instructions.pdf)
 
 ### Preparation
 

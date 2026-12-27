@@ -1,6 +1,7 @@
 # Edit descriptions and links here. Dimensions belong in the design records.
 # Project paths start at the root. Part and AI links start at parts/<full-id>/.
 project:
+  guide_site: https://oomlout.github.io/oomlout_oobb_holder_motor_pump_submersible_jt_500/
   title: JT-500 pump holder
   featured: oobb_holder_motor_pump_submersible_jt_500
   purpose: Support a JT-500 pump upright on an OOBB base. The two roof openings let you reverse the pump to suit
